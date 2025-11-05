@@ -47,7 +47,7 @@ export const Indicator: React.FC<IndicatorProps> = ({
     <group ref={groupRef} position={position}>
       {/* Małe kółko */}
       <mesh>
-        <ringGeometry args={[size * 2, size * 2 + 0.004 * (1.001 * distance), 32]} />
+        <ringGeometry args={[size * 2, size * 2 + 0.05, 32]} />
         <meshBasicMaterial color={color} transparent opacity={0.8} />
       </mesh>
 

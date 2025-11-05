@@ -11,7 +11,7 @@ export const SolarSystem: React.FC = () => {
       <pointLight position={[0, 0, 0]} intensity={2.5} />
       <Stars radius={100} depth={50} count={5000} factor={4} fade />
 
-      {planetsData.planets.map((p) =>
+      {planetsData.celestialBodies.map((p) =>
         p.name === 'Sun' ? (
           <Sun
             key={p.name}

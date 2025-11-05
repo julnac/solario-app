@@ -1,7 +1,8 @@
 {
-  "planets": [
+  "celestialBodies": [
     {
       "name": "Sun",
+      "type": "star",
       "radiusKm": 696340,
       "distanceFromSunKm": 0,
       "orbitalPeriodDays": 0,
@@ -11,11 +12,12 @@
       "scale": 109.2,
       "distanceScale": 0,
       "emissive": true,
-      "emissiveIntensity": 2.5,
-      "lightIntensity": 3.0
+      "emissiveIntensity": 5,
+      "lightIntensity": 6
     },
     {
       "name": "Mercury",
+      "type": "planet",
       "radiusKm": 2439.7,
       "distanceFromSunKm": 57910000,
       "orbitalPeriodDays": 88,
@@ -27,6 +29,7 @@
     },
     {
       "name": "Venus",
+      "type": "planet",
       "radiusKm": 6051.8,
       "distanceFromSunKm": 108200000,
       "orbitalPeriodDays": 225,
@@ -38,6 +41,7 @@
     },
     {
       "name": "Earth",
+      "type": "planet",
       "radiusKm": 6371,
       "distanceFromSunKm": 149600000,
       "orbitalPeriodDays": 365.25,
@@ -49,6 +53,7 @@
     },
     {
       "name": "Mars",
+      "type": "planet",
       "radiusKm": 3389.5,
       "distanceFromSunKm": 227900000,
       "orbitalPeriodDays": 687,
@@ -60,6 +65,7 @@
     },
     {
       "name": "Jupiter",
+      "type": "planet",
       "radiusKm": 69911,
       "distanceFromSunKm": 778500000,
       "orbitalPeriodDays": 4333,
@@ -71,6 +77,7 @@
     },
     {
       "name": "Saturn",
+      "type": "planet",
       "radiusKm": 58232,
       "distanceFromSunKm": 1434000000,
       "orbitalPeriodDays": 10759,
@@ -84,6 +91,7 @@
     },
     {
       "name": "Uranus",
+      "type": "planet",
       "radiusKm": 25362,
       "distanceFromSunKm": 2871000000,
       "orbitalPeriodDays": 30687,
@@ -95,6 +103,7 @@
     },
     {
       "name": "Neptune",
+      "type": "planet",
       "radiusKm": 24622,
       "distanceFromSunKm": 4495000000,
       "orbitalPeriodDays": 60190,
